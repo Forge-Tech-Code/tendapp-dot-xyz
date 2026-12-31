@@ -48,12 +48,12 @@ export default function Home() {
             </ul>
           </div>
         </section>
-        {/* Seasonal: take the Christmas sentence out in early January. At the end of January, give this section a heading and text without the New Year. */}
+        {/* Seasonal: at the end of January, give this section a heading and text without the New Year. */}
         <section className="buy">
           <div className="wrap">
             <div>
               <h2>365 empty dots start on January 1.</h2>
-              <p>Start the year with one small habit. Five minutes counts. One payment, no subscription, Android 8.0 and up. There is a Christmas look, in Settings.</p>
+              <p>Start the year with one small habit. Five minutes counts. One payment, no subscription, Android 8.0 and up. There is a New Year look with gold and silver confetti, in Settings.</p>
             </div>
             <PlayButton />
           </div>
